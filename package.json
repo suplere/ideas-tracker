@@ -9,6 +9,9 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@appwrite.io/pink": "^1.0.0",
+    "@appwrite.io/pink-icons": "^1.0.0",
+    "appwrite": "^21.5.0",
     "next": "16.1.6",
     "react": "19.2.3",
     "react-dom": "19.2.3"
